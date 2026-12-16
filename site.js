@@ -41,19 +41,6 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Hero video: pause for reduced motion.
-  // Headline types itself in, letter by letter (screen readers get the whole title).
-  var h1 = document.querySelector('.hero h1');
-  if (h1 && !calm) {
-    var txt = h1.textContent; h1.setAttribute('aria-label', txt); h1.textContent = '';
-    h1.classList.add('typing'); h1.classList.remove('rise');
-    txt.split('').forEach(function (c, i) {
-      var sp = document.createElement('span'); sp.className = 'ch'; sp.setAttribute('aria-hidden', 'true');
-      sp.textContent = c; sp.style.animationDelay = (0.1 + i * 0.045) + 's'; h1.appendChild(sp);
-    });
-    setTimeout(function () { h1.classList.add('typed'); }, 600 + txt.length * 45 + 1800);
-  }
-
   // The opening clip is vertical: it belongs to phones. On wide screens it would be blown up and soft.
   if (window.matchMedia('(min-width: 900px)').matches) {
     var hv0 = document.querySelector('.slides > video'), hd = document.querySelectorAll('#heroDots button');
