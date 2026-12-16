@@ -127,7 +127,7 @@ p{margin:0}
 section{padding-block:clamp(64px,9vw,120px);scroll-margin-top:70px}
 main{counter-reset:chap}
 main > section:not(.contact):not(.band-photo){counter-increment:chap}
-main > section:not(.contact):not(.band-photo) h2:first-of-type::before{content:counter(chap,decimal-leading-zero);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
+h2[data-n]::before{content:attr(data-n);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
 section + section{border-top:1px solid var(--line)}
 .band{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .band.flip .media{order:-1}
@@ -445,6 +445,8 @@ html{overflow-x:clip}
   .js .reveal.armed{opacity:1;transform:none}
   .js .ph.armed img{clip-path:none;transform:none}
 }
+main > section[style*="--hm"]{content-visibility:auto;contain-intrinsic-size:auto var(--hm)}
+@media (min-width:900px){main > section[style*="--hd"]{contain-intrinsic-size:auto var(--hd)}}
 .typing .w{display:inline-block;white-space:nowrap}
 .typing .ch{opacity:0;animation:typein .05s linear calc(var(--i) * 32ms) both}
 .typing .w:last-child{position:relative}
@@ -514,10 +516,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </div>
 
-<section id="iluf-bait">
+<section id="iluf-bait" style="--hm:919px;--hd:664px">
   <div class="wrap band">
     <div class="stack prose reveal">
-      <h2>למה אילוף בבית</h2>
+      <h2 data-n="01">למה אילוף בבית</h2>
       <p>השיעורים מתקיימים אצלכם בבית, כי שם הכלב חי ושם ההרגלים נוצרים. אנחנו עובדים עם הכלב, ועובדים גם איתכם, כדי שההתקדמות תישאר אחרי שהשיעור נגמר.</p>
       <p>סנטי מכיר את זה מהצד שלכם: הבוקסר והבול טרייר שלו, אלביס ומיילו, רבו בלי הפסקה, ושלושים מפגשי אילוף לא שינו כלום. זה מה ששלח אותו ללמוד אילוף בעצמו.</p>
       <p>השיעורים נמכרים ככרטיסייה של מפגשים. מגיעים לנהריה, לעכו, לקריות, לכרמיאל, למעלות-תרשיחא, לשלומי וליישובי הגליל המערבי.</p>
@@ -529,9 +531,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="al-ma">
+<section id="al-ma" style="--hm:1638px;--hd:961px">
   <div class="wrap stack" style="gap:40px">
-    <h2 class="reveal">על מה עובדים</h2>
+    <h2 data-n="02" class="reveal">על מה עובדים</h2>
     <div class="grid3">
       <div class="cell reveal"><h3>חינוך גורים</h3><p>צרכים במקום, נשיכות משחק והרגלים נכונים מהיום הראשון. גור לא מגיע מהמפעל כשהוא יודע. צריך להראות לו וללמד אותו.</p></div>
       <div class="cell reveal" style="--d:.08s"><h3>הליכה ברצועה</h3><p>כלב שמושך, עוצר כל שני מטרים או מתפרץ על כל גירוי בטיול.</p></div>
@@ -547,9 +549,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="gisha">
+<section id="gisha" style="--hm:1831px;--hd:1006px">
   <div class="wrap stack" style="gap:48px">
-    <h2 class="reveal">איך אנחנו רואים כלבים</h2>
+    <h2 data-n="03" class="reveal">איך אנחנו רואים כלבים</h2>
     <div class="quotes">
       <blockquote class="reveal">הרבה פעמים החוקים הם הגבולות שלנו, ואנשים שוכחים את זה. ודווקא זאת הבעיה העיקרית: גבולות.<cite>מרום</cite></blockquote>
       <blockquote class="reveal" style="--d:.1s">הרבה אנשים מאמצים כלב, פוחדים שהוא לא ירגיש בבית, ואז דואגים לו יותר מדי ונותנים לו יותר מדי. זה רק עושה רע.<cite>סנטי</cite></blockquote>
@@ -564,9 +566,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="ezorim">
+<section id="ezorim" style="--hm:686px;--hd:572px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
+    <h2 data-n="04" class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
     <ul class="towns reveal">
       <li><b>נהריה.</b> כאן נמצאים בית הספר, הפנסיון וגן היום, ולכאן מגיעים גם לשיעורי אילוף בבית.</li>
       <li><b>עכו.</b> אילוף בבית הלקוח. לפנסיון ולגן היום מביאים את הכלב לנהריה.</li>
@@ -577,9 +579,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sheelot">
+<section id="sheelot" style="--hm:507px;--hd:597px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">שאלות נפוצות</h2>
+    <h2 data-n="05" class="reveal">שאלות נפוצות</h2>
     <div class="faq" id="faqList">
       <details>
         <summary>הכלב שלי לא מסתדר עם כלבים אחרים, פוחד או בורח. אפשר בכל זאת?</summary>
@@ -597,7 +599,7 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="kesher" class="contact">
+<section id="kesher" class="contact" style="--hm:555px;--hd:534px">
   <div class="wrap stack" style="gap:22px">
     <h2>רוצים ללמוד אצלנו, או להשאיר אצלנו כלב?</h2>
     <p class="prose">הכי מהיר בוואטסאפ. כתבו לנו מה אתם מחפשים: הקורס, פנסיון, גן יום או אילוף בבית.</p>

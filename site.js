@@ -105,6 +105,21 @@
     });
   });
 
+  // Menu jumps: once the page settles, line up exactly with the section that was asked for.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    var t = a && a.getAttribute('href').length > 1 && document.getElementById(a.getAttribute('href').slice(1));
+    if (!t || !('onscrollend' in window)) return;
+    var tries = 0;
+    function align() {
+      var gap = t.getBoundingClientRect().top - (parseFloat(getComputedStyle(t).scrollMarginTop) || 0);
+      if (Math.abs(gap) < 6 || ++tries > 4) { window.removeEventListener('scrollend', align); return; }
+      window.scrollBy({ top: gap, behavior: 'instant' });
+    }
+    window.addEventListener('scrollend', align);
+    ['wheel', 'touchstart'].forEach(function (k) { window.addEventListener(k, function () { tries = 9; }, { passive: true, once: true }); });
+  });
+
   // Mobile menu.
   var btn = document.getElementById('menuBtn'), nav = document.getElementById('siteNav');
   btn.addEventListener('click', function () {
@@ -300,7 +315,7 @@
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       var el = e.target;
-      if (e.isIntersecting || e.boundingClientRect.top < 0) { seen = true; el.classList.remove('armed'); el.classList.add('shown'); io.unobserve(el); }
+      if (e.isIntersecting || (e.boundingClientRect.height && e.boundingClientRect.top < 0)) { seen = true; el.classList.remove('armed'); el.classList.add('shown'); io.unobserve(el); }
       else if (!el.classList.contains('shown')) { seen = true; el.classList.add('armed'); }
     });
   }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
@@ -311,6 +326,7 @@
     clearTimeout(settle);
     settle = setTimeout(function () {
       document.querySelectorAll('.reveal.armed').forEach(function (el) {
+        if (el.checkVisibility && !el.checkVisibility({ contentVisibilityAuto: true })) return;
         if (el.getBoundingClientRect().top < window.innerHeight) { el.classList.remove('armed'); el.classList.add('shown'); }
       });
     }, 180);

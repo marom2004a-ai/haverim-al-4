@@ -127,7 +127,7 @@ p{margin:0}
 section{padding-block:clamp(64px,9vw,120px);scroll-margin-top:70px}
 main{counter-reset:chap}
 main > section:not(.contact):not(.band-photo){counter-increment:chap}
-main > section:not(.contact):not(.band-photo) h2:first-of-type::before{content:counter(chap,decimal-leading-zero);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
+h2[data-n]::before{content:attr(data-n);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
 section + section{border-top:1px solid var(--line)}
 .band{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .band.flip .media{order:-1}
@@ -445,6 +445,8 @@ html{overflow-x:clip}
   .js .reveal.armed{opacity:1;transform:none}
   .js .ph.armed img{clip-path:none;transform:none}
 }
+main > section[style*="--hm"]{content-visibility:auto;contain-intrinsic-size:auto var(--hm)}
+@media (min-width:900px){main > section[style*="--hd"]{contain-intrinsic-size:auto var(--hd)}}
 .typing .w{display:inline-block;white-space:nowrap}
 .typing .ch{opacity:0;animation:typein .05s linear calc(var(--i) * 32ms) both}
 .typing .w:last-child{position:relative}
@@ -515,10 +517,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </div>
 
-<section id="eich">
+<section id="eich" style="--hm:789px;--hd:613px">
   <div class="wrap band">
     <div class="stack prose reveal">
-      <h2>איך זה עובד</h2>
+      <h2 data-n="01">איך זה עובד</h2>
       <p>הכלב לן בפנסיון ועובד עם המאלף במהלך השהות. בין חודש לחודש וחצי, וכל כלב בקצב שלו.</p>
       <p>האילוף לא נגמר בפנסיון: בסוף התקופה אנחנו מדריכים גם אתכם, כדי שההתקדמות תישאר בבית.</p>
       <p>כמו בפנסיון הרגיל, אתם מקבלים מאיתנו כל יום תמונה או סרטון של הכלב.</p>
@@ -530,9 +532,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="lifnei">
+<section id="lifnei" style="--hm:1598px;--hd:992px">
   <div class="wrap stack" style="gap:40px">
-    <h2 class="reveal">מה חשוב לדעת</h2>
+    <h2 data-n="02" class="reveal">מה חשוב לדעת</h2>
     <div class="grid3">
       <div class="cell reveal"><h3>על מה עובדים</h3><p>הקשבה, גבולות והליכה ברצועה.</p></div>
       <div class="cell reveal" style="--d:.08s"><h3>כמה זמן</h3><p>בין חודש לחודש וחצי. כל כלב בקצב שלו.</p></div>
@@ -547,9 +549,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="ezorim">
+<section id="ezorim" style="--hm:686px;--hd:572px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
+    <h2 data-n="03" class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
     <ul class="towns reveal">
       <li><b>נהריה.</b> כאן נמצאים בית הספר, הפנסיון וגן היום, ולכאן מגיעים גם לשיעורי אילוף בבית.</li>
       <li><b>עכו.</b> אילוף בבית הלקוח. לפנסיון ולגן היום מביאים את הכלב לנהריה.</li>
@@ -560,9 +562,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sheelot">
+<section id="sheelot" style="--hm:578px;--hd:668px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">שאלות נפוצות</h2>
+    <h2 data-n="04" class="reveal">שאלות נפוצות</h2>
     <div class="faq" id="faqList">
       <details>
         <summary>כמה זמן הכלב נשאר בפנסיון אילוף?</summary>
@@ -584,7 +586,7 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="kesher" class="contact">
+<section id="kesher" class="contact" style="--hm:555px;--hd:534px">
   <div class="wrap stack" style="gap:22px">
     <h2>רוצים ללמוד אצלנו, או להשאיר אצלנו כלב?</h2>
     <p class="prose">הכי מהיר בוואטסאפ. כתבו לנו מה אתם מחפשים: הקורס, פנסיון, גן יום או אילוף בבית.</p>

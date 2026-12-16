@@ -128,7 +128,7 @@ p{margin:0}
 section{padding-block:clamp(64px,9vw,120px);scroll-margin-top:70px}
 main{counter-reset:chap}
 main > section:not(.contact):not(.band-photo){counter-increment:chap}
-main > section:not(.contact):not(.band-photo) h2:first-of-type::before{content:counter(chap,decimal-leading-zero);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
+h2[data-n]::before{content:attr(data-n);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
 section + section{border-top:1px solid var(--line)}
 .band{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .band.flip .media{order:-1}
@@ -446,6 +446,8 @@ html{overflow-x:clip}
   .js .reveal.armed{opacity:1;transform:none}
   .js .ph.armed img{clip-path:none;transform:none}
 }
+main > section[style*="--hm"]{content-visibility:auto;contain-intrinsic-size:auto var(--hm)}
+@media (min-width:900px){main > section[style*="--hd"]{contain-intrinsic-size:auto var(--hd)}}
 .typing .w{display:inline-block;white-space:nowrap}
 .typing .ch{opacity:0;animation:typein .05s linear calc(var(--i) * 32ms) both}
 .typing .w:last-child{position:relative}
@@ -540,10 +542,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </div>
 
-<section id="beit-sefer">
+<section id="beit-sefer" style="--hm:984px;--hd:696px">
   <div class="wrap band">
     <div class="stack prose reveal">
-      <h2>למה בית ספר</h2>
+      <h2 data-n="01">למה בית ספר</h2>
       <p>הרבה אנשים אוהבים כלבים, אבל לא כל אחד יודע לעבוד איתם באמת. כשכלב נושך, נובח או לא מקשיב, זה לא קורה סתם. יש מאחורי זה סיבה. זה בדיוק מה שאנחנו מלמדים: לראות את הסיבה, ולא רק את ההתנהגות.</p>
       <p>אנחנו מנהלים פנסיון עם יותר מ-20 כלבים בכל רגע נתון, ועבדנו עם יותר מ-1,000 כלבים ובעליהם. הקמנו את הקורס כדי להעביר את הידע הזה הלאה, למי שתמיד הייתה לו חיבה לכלבים והגיע הזמן לקחת אותה צעד קדימה.</p>
       <p>אולי אמרו לכם פעם שיש לכם גישה לכלבים. אולי אתם אלה שתמיד ניגשים לכלב ראשון. בין חיבור טוב לכלבים לבין אילוף מקצועי יש דרך, ואת הדרך הזאת אנחנו כאן כדי להראות.</p>
@@ -555,7 +557,7 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="hatama" class="contact signup">
+<section id="hatama" class="contact signup" style="--hm:1260px;--hd:795px">
   <span id="kesher" class="anchor" aria-hidden="true"></span>
   <div class="wrap signup-grid">
     <div class="stack signup-copy reveal">
@@ -607,10 +609,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="arbaa">
+<section id="arbaa" style="--hm:1227px;--hd:893px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:40px">
-    <h2 class="reveal">ארבעה דברים שחשוב לדעת לפני שהופכים למאלפי כלבים</h2>
+    <h2 data-n="02" class="reveal">ארבעה דברים שחשוב לדעת לפני שהופכים למאלפי כלבים</h2>
     <div class="grid2">
       <div class="cell reveal"><span class="big num">1</span><h3>מאלפים בני אדם יותר מכלבים</h3><p>הכלב לומד מהר. הבעלים פחות.</p></div>
       <div class="cell reveal" style="--d:.08s"><span class="big num">2</span><h3>המיומנות הכי חשובה היא לקרוא שפת גוף</h3><p>מי שלא רואה את הלחץ לפני הביס, מגיע מאוחר.</p></div>
@@ -620,16 +622,16 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section class="band-photo" aria-label="כלב עייף הוא כלב רגוע">
+<section class="band-photo" aria-label="כלב עייף הוא כלב רגוע" style="--hm:544px;--hd:663px">
   <img class="band-img" src="img3/park1.webp" srcset="img3/park1-640.webp 640w, img3/park1-960.webp 960w, img3/park1.webp 1066w" sizes="100vw" width="1066" height="1600" alt="" loading="lazy">
   <div class="wrap"><p class="band-line reveal">כלב עייף<br>הוא כלב רגוע.</p><p class="band-cite reveal" style="--d:.15s">מרום</p></div>
 </section>
 
-<section id="kurs">
+<section id="kurs" style="--hm:1655px;--hd:1202px">
   <div class="wrap stack" style="gap:44px">
     <div class="band flip">
       <div class="stack prose reveal">
-        <h2>קורס מאלפי כלבים</h2>
+        <h2 data-n="03">קורס מאלפי כלבים</h2>
         <p>עשרה חודשים, פעם בשבוע בערב, בקבוצה קטנה של עד שמונה סטודנטים. מלמדים מרום וסנטי, ומגיעים גם מרצים ואורחים מהתחום.</p>
         <p>המתחם נמצא ממש ליד חוות בורדר קולי שבפיקוח ההתאחדות לכלבנות. בחווה הסטודנטים עובדים עם בורדר קולי שמתחרה בתחרויות פריסבי, ולומדים איך עובדים עם כלב שנולד בשביל מה שהוא עושה.</p>
         <p class="pull">10 חודשים, ויוצאים מאלפים.</p>
@@ -654,12 +656,12 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="mi-anachnu">
+<section id="mi-anachnu" style="--hm:2767px;--hd:1851px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:56px">
     <div class="band band-solo">
       <div class="stack prose reveal">
-        <h2>מרום וסנטי</h2>
+        <h2 data-n="04">מרום וסנטי</h2>
         <p>חברים על 4, או חברים על ארבע כמו שאנחנו אומרים את זה, הוא פנסיון ואילוף לכלבים שעוברים שיקום, לכלבים שצריכים עזרה בבית, ובית ספר למי שרוצה ללמוד את המקצוע.</p>
         <p>סיפרנו על הדרך שלנו בפודקאסט "מי מציל את מי" של יובל ומעיין, שעוסק באימוץ כלבים.</p>
         <div class="ph podcast"><img src="img3/podcast.webp" srcset="img3/podcast-640.webp 640w, img3/podcast-960.webp 960w, img3/podcast.webp 1080w" sizes="(max-width: 899px) 50vw, 33vw" width="1080" height="1150" loading="lazy" alt="מרום וסנטי באולפן הפודקאסט, בחולצות של חברים על 4"></div>
@@ -697,9 +699,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sipurim">
+<section id="sipurim" style="--hm:1150px;--hd:680px">
   <div class="wrap stack" style="gap:40px">
-    <h2 class="reveal">שלושה כלבים שעשו אותנו מאלפים</h2>
+    <h2 data-n="05" class="reveal">שלושה כלבים שעשו אותנו מאלפים</h2>
     <div class="grid3">
       <div class="cell reveal">
         <h3>הבורדר קולי של הבית</h3>
@@ -717,9 +719,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="gisha">
+<section id="gisha" style="--hm:786px;--hd:578px">
   <div class="wrap stack" style="gap:48px">
-    <h2 class="reveal">איך אנחנו רואים כלבים</h2>
+    <h2 data-n="06" class="reveal">איך אנחנו רואים כלבים</h2>
     <div class="quotes">
       <blockquote class="reveal">הרבה פעמים החוקים הם הגבולות שלנו, ואנשים שוכחים את זה. ודווקא זאת הבעיה העיקרית: גבולות.<cite>מרום</cite></blockquote>
       <blockquote class="reveal" style="--d:.1s">הרבה אנשים מאמצים כלב, פוחדים שהוא לא ירגיש בבית, ואז דואגים לו יותר מדי ונותנים לו יותר מדי. זה רק עושה רע.<cite>סנטי</cite></blockquote>
@@ -728,11 +730,11 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sherutim">
+<section id="sherutim" style="--hm:2796px;--hd:1766px">
   <div class="wrap stack" style="gap:44px">
     <div class="band band-solo">
       <div class="stack prose reveal">
-        <h2>פנסיון ואילוף, כל יום</h2>
+        <h2 data-n="07">פנסיון ואילוף, כל יום</h2>
         <p>מה שאנחנו מלמדים בקורס, אנחנו עושים בעצמנו כל יום. את הפנסיון מנהל מאלף כלבים, ואתם מקבלים כל יום תמונה או סרטון של הכלב.</p>
         <p class="soft">במתחם יש חצר דשא, חצר חול מוצלת, דק עץ ומגרש אילוף. הפנסיון נמצא בנהריה, ואת הכתובת המדויקת אנחנו מוסרים כשמתאמים את ההגעה.</p>
       </div>
@@ -766,11 +768,11 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="galeria">
+<section id="galeria" style="--hm:577px;--hd:860px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:28px">
     <div class="gal-head reveal">
-      <h2>יום רגיל אצלנו</h2>
+      <h2 data-n="08">יום רגיל אצלנו</h2>
       <div class="gal-nav">
         <button type="button" class="gal-btn" id="galPrev" aria-label="לתמונה הקודמת">→</button>
         <button type="button" class="gal-btn" id="galNext" aria-label="לתמונה הבאה">←</button>
@@ -799,9 +801,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="maamarim">
+<section id="maamarim" style="--hm:838px;--hd:755px">
   <div class="wrap stack" style="gap:36px">
-    <h2 class="reveal">מאמרים קצרים</h2>
+    <h2 data-n="09" class="reveal">מאמרים קצרים</h2>
     <p class="soft reveal" style="max-width:60ch">כל המאמרים בנויים מדברים שמרום וסנטי אמרו בפודקאסט "מי מציל את מי".</p>
     <div class="articles" id="artList">
       <details class="article reveal">
@@ -864,9 +866,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="ezorim">
+<section id="ezorim" style="--hm:686px;--hd:572px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
+    <h2 data-n="10" class="reveal">נהריה, עכו, הקריות והגליל המערבי</h2>
     <ul class="towns reveal">
       <li><b>נהריה.</b> כאן נמצאים בית הספר, הפנסיון וגן היום, ולכאן מגיעים גם לשיעורי אילוף בבית.</li>
       <li><b>עכו.</b> אילוף בבית הלקוח. לפנסיון ולגן היום מביאים את הכלב לנהריה.</li>
@@ -877,10 +879,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sheelot">
+<section id="sheelot" style="--hm:797px;--hd:917px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">שאלות נפוצות</h2>
+    <h2 data-n="11" class="reveal">שאלות נפוצות</h2>
     <div class="faq-search reveal"><label for="faqQ">חיפוש בשאלות</label><input id="faqQ" type="search" placeholder="למשל: חיסונים, קורס, איסוף" autocomplete="off"><p class="note" id="faqNone" hidden>לא מצאנו שאלה כזו. שלחו לנו וואטסאפ ונענה.</p></div>
     <div class="faq" id="faqList">
       <details>

@@ -127,7 +127,7 @@ p{margin:0}
 section{padding-block:clamp(64px,9vw,120px);scroll-margin-top:70px}
 main{counter-reset:chap}
 main > section:not(.contact):not(.band-photo){counter-increment:chap}
-main > section:not(.contact):not(.band-photo) h2:first-of-type::before{content:counter(chap,decimal-leading-zero);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
+h2[data-n]::before{content:attr(data-n);display:block;font-family:var(--body);font-size:.95rem;font-weight:700;letter-spacing:.12em;color:var(--ochre);margin-bottom:14px}
 section + section{border-top:1px solid var(--line)}
 .band{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .band.flip .media{order:-1}
@@ -445,6 +445,8 @@ html{overflow-x:clip}
   .js .reveal.armed{opacity:1;transform:none}
   .js .ph.armed img{clip-path:none;transform:none}
 }
+main > section[style*="--hm"]{content-visibility:auto;contain-intrinsic-size:auto var(--hm)}
+@media (min-width:900px){main > section[style*="--hd"]{contain-intrinsic-size:auto var(--hd)}}
 .typing .w{display:inline-block;white-space:nowrap}
 .typing .ch{opacity:0;animation:typein .05s linear calc(var(--i) * 32ms) both}
 .typing .w:last-child{position:relative}
@@ -515,10 +517,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </div>
 
-<section id="beit-sefer">
+<section id="beit-sefer" style="--hm:984px;--hd:696px">
   <div class="wrap band">
     <div class="stack prose reveal">
-      <h2>למה בית ספר</h2>
+      <h2 data-n="01">למה בית ספר</h2>
       <p>הרבה אנשים אוהבים כלבים, אבל לא כל אחד יודע לעבוד איתם באמת. כשכלב נושך, נובח או לא מקשיב, זה לא קורה סתם. יש מאחורי זה סיבה. זה בדיוק מה שאנחנו מלמדים: לראות את הסיבה, ולא רק את ההתנהגות.</p>
       <p>אנחנו מנהלים פנסיון עם יותר מ-20 כלבים בכל רגע נתון, ועבדנו עם יותר מ-1,000 כלבים ובעליהם. הקמנו את הקורס כדי להעביר את הידע הזה הלאה, למי שתמיד הייתה לו חיבה לכלבים והגיע הזמן לקחת אותה צעד קדימה.</p>
       <p>אולי אמרו לכם פעם שיש לכם גישה לכלבים. אולי אתם אלה שתמיד ניגשים לכלב ראשון. בין חיבור טוב לכלבים לבין אילוף מקצועי יש דרך, ואת הדרך הזאת אנחנו כאן כדי להראות.</p>
@@ -530,10 +532,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="arbaa">
+<section id="arbaa" style="--hm:1227px;--hd:893px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:40px">
-    <h2 class="reveal">ארבעה דברים שחשוב לדעת לפני שהופכים למאלפי כלבים</h2>
+    <h2 data-n="02" class="reveal">ארבעה דברים שחשוב לדעת לפני שהופכים למאלפי כלבים</h2>
     <div class="grid2">
       <div class="cell reveal"><span class="big num">1</span><h3>מאלפים בני אדם יותר מכלבים</h3><p>הכלב לומד מהר. הבעלים פחות.</p></div>
       <div class="cell reveal" style="--d:.08s"><span class="big num">2</span><h3>המיומנות הכי חשובה היא לקרוא שפת גוף</h3><p>מי שלא רואה את הלחץ לפני הביס, מגיע מאוחר.</p></div>
@@ -543,11 +545,11 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="kurs">
+<section id="kurs" style="--hm:3740px;--hd:2124px">
   <div class="wrap stack" style="gap:44px">
     <div class="band flip">
       <div class="stack prose reveal">
-        <h2>קורס מאלפי כלבים</h2>
+        <h2 data-n="03">קורס מאלפי כלבים</h2>
         <p>עשרה חודשים, פעם בשבוע בערב, בקבוצה קטנה של עד שמונה סטודנטים. מלמדים מרום וסנטי, ומגיעים גם מרצים ואורחים מהתחום.</p>
         <p>המתחם נמצא ממש ליד חוות בורדר קולי שבפיקוח ההתאחדות לכלבנות. בחווה הסטודנטים עובדים עם בורדר קולי שמתחרה בתחרויות פריסבי, ולומדים איך עובדים עם כלב שנולד בשביל מה שהוא עושה.</p>
         <p class="pull">10 חודשים, ויוצאים מאלפים.</p>
@@ -587,10 +589,10 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="hatama">
+<section id="hatama" style="--hm:821px;--hd:611px">
   <div class="wrap band" style="align-items:start">
     <div class="stack prose reveal">
-      <h2>בדיקת התאמה לקורס</h2>
+      <h2 data-n="04">בדיקת התאמה לקורס</h2>
       <p>מלאו כמה פרטים, והטופס יכין לכם הודעת וואטסאפ מוכנה לשליחה אלינו. נחזור אליכם עם מועד המחזור הקרוב, המחיר ושיחת התאמה קצרה.</p>
       <p class="note">הפרטים לא נשמרים באתר. הם עוברים רק להודעה שאתם שולחים.</p>
     </div>
@@ -624,12 +626,12 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="mi-anachnu">
+<section id="mi-anachnu" style="--hm:3213px;--hd:2180px">
   <div class="paws reveal" aria-hidden="true"><i style="--i:0"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:1"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:2"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:3"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:4"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><i style="--i:5"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="5.5" cy="9.5" rx="2" ry="2.6"/><ellipse cx="9.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i></div>
   <div class="wrap stack" style="gap:56px">
     <div class="band">
       <div class="stack prose reveal">
-        <h2>מרום וסנטי</h2>
+        <h2 data-n="05">מרום וסנטי</h2>
         <p>חברים על 4, או חברים על ארבע כמו שאנחנו אומרים את זה, הוא פנסיון ואילוף לכלבים שעוברים שיקום, לכלבים שצריכים עזרה בבית, ובית ספר למי שרוצה ללמוד את המקצוע.</p>
         <p>סיפרנו על הדרך שלנו בפודקאסט "מי מציל את מי" של יובל ומעיין, שעוסק באימוץ כלבים.</p>
         <div class="ph podcast"><img src="img3/podcast.webp" srcset="img3/podcast-640.webp 640w, img3/podcast-960.webp 960w, img3/podcast.webp 1080w" sizes="(max-width: 899px) 50vw, 33vw" width="1080" height="1150" loading="lazy" alt="מרום וסנטי באולפן הפודקאסט, בחולצות של חברים על 4"></div>
@@ -670,9 +672,9 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="sheelot">
+<section id="sheelot" style="--hm:448px;--hd:597px">
   <div class="wrap stack" style="gap:32px">
-    <h2 class="reveal">שאלות נפוצות</h2>
+    <h2 data-n="06" class="reveal">שאלות נפוצות</h2>
     <div class="faq" id="faqList">
       <details>
         <summary>למי מתאים קורס מאלפי הכלבים?</summary>
@@ -690,7 +692,7 @@ html:not(.go) .glow,html:not(.go) .ticker div,html:not(.go) .cue i{animation-pla
   </div>
 </section>
 
-<section id="kesher" class="contact">
+<section id="kesher" class="contact" style="--hm:555px;--hd:534px">
   <div class="wrap stack" style="gap:22px">
     <h2>רוצים ללמוד אצלנו, או להשאיר אצלנו כלב?</h2>
     <p class="prose">הכי מהיר בוואטסאפ. כתבו לנו מה אתם מחפשים: הקורס, פנסיון, גן יום או אילוף בבית.</p>
